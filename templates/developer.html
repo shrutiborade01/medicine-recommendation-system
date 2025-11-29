@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+  </head>
+  <body>
+    <style>
+        /* Full-screen blurred background image */
+        body, html {
+          margin: 0;
+          padding: 0;
+          height: 100%;
+          font-family: 'Segoe UI', sans-serif;
+        }
+    
+        .bg-image {
+          background-image: url('{{ url_for("static", filename="img1.png") }}'); /* Flask-compatible */
+          background-size: cover;
+          background-position: center;
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          filter: blur(8px);
+          z-index: -1;
+        }
+    
+        .content {
+          position: relative;
+          padding: 40px;
+          max-width: 700px;
+          margin: 100px auto;
+          background: rgba(255, 255, 255, 0.85);
+          border-radius: 10px;
+          box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+          z-index: 1;
+        }
+    
+        h1 {
+          color: #add6d6;
+        }
+        h2 {
+          color: #0d0511;
+        }
+    
+        p {
+          color: #0b253e;
+          font-size: 18px;
+        }
+      </style>
+    </head>
+    <body>
+    
+      <!-- Blurred Background Image -->
+      <div class="bg-image"></div>
+    
+      
+
+  <div class="container my-4 mt-4">
+<h6>    About RAUTH CHAWAN: Your AI & ML Engineer
+</h6>
+<h5>Meet the Developer</h5>
+
+<p>Hello, RAUTH CHAWAN, your AI and Machine Learning Engineer with over 5 years of experience in the field. I am passionate about harnessing the power of technology to make a positive impact on people's lives. Allow me to share a bit about my journey in the world of artificial intelligence and machine learning.
+</p>
+<h5>My Expertise
+</h5>
+<p>With a strong academic background in computer science and a deep fascination for AI and ML, I embarked on a journey that has taken me across the globe, working on diverse and innovative projects. Over the years, I've had the privilege of collaborating on international projects that have pushed the boundaries of what's possible in AI and ML.
+</p>
+<h5>A Commitment to Excellence
+</h5>
+<p>My work is driven by a commitment to excellence and a belief that technology should be accessible and beneficial to everyone. Whether it's developing predictive models, creating intelligent algorithms, or designing user-friendly interfaces, I strive for solutions that are both cutting-edge and user-centric.
+</p>
+<h5>Passion for Health Tech
+</h5>
+<p>The development of medicine recommendations represents a convergence of my passion for AI and my dedication to improving healthcare accessibility. I believe that AI has the potential to transform the way we approach healthcare, making it more personalized and informative. This platform is a testament to that vision.
+</p>
+<h5>Join Me on this Journey
+</h5>
+<p>I invite you to explore medicine recommendations and experience firsthand the fusion of AI and healthcare. Together, we can empower individuals with knowledge, promote well-being, and contribute to a brighter and healthier future.
+</p>
+  </div>
+  <style>
+    /* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* General Page Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #eef1f5; /* Softer background */
+    color: #34495e; /* Dark blue-gray text */
+    margin: 0;
+    padding: 0;
+}
+
+/* Container Styling */
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 850px;
+    margin: 40px auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Subtle hover effect */
+.container:hover {
+    transform: translateY(-3px);
+}
+
+/* Section Title */
+h6 {
+    color: #e74c3c;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+}
+
+/* Main Headings */
+h5 {
+    color: #3498db;
+    font-weight: 700;
+    margin-top: 25px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 6px;
+    display: inline-block;
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #555;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Hover Effect for Emphasis */
+p:hover {
+    color: #e67e22;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+    
+    h5 {
+        font-size: 20px;
+    }
+    
+    p {
+        font-size: 15px;
+    }
+}
+
+
+  </style>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    </body>
+  </html>
